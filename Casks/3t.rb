@@ -1,6 +1,6 @@
 cask "3t" do
-  version "1.4.0"
-  sha256 "d313e52202167c94b846a08ac0c363d24cc9df0fd0264e9167fe536c86c4212b"
+  version "1.5.0"
+  sha256 "474c8e7a6fa5b352be5ca76b7a1cc054a8b8508f5017c87d5de35dd0cf313d6f"
 
   url "https://get3t.app/downloads/3t-#{version}-macos.dmg"
   name "3T"
